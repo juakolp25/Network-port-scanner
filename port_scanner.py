@@ -32,7 +32,7 @@ def scan_ports(target, ports):
 
 if __name__ == "__main__":
     # Puedes cambiar la IP por una de una máquina de laboratorio o '127.0.0.1'
-    target_host = "127.0.0.1" 
+    target_host = "scanme.nmap.org" 
     # Lista de puertos comunes para auditar
     ports_to_scan = [21, 22, 23, 25, 53, 80, 110, 443, 3306, 3389, 8080]
     
