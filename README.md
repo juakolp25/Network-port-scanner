@@ -18,5 +18,8 @@ Este proyecto demuestra conocimientos fundamentales en **Networking**, protocolo
 1. Edita el archivo para cambiar la variable `target_host` a la IP de tu laboratorio.
 2. Ejecuta: `python port_scanner.py`
 
+### Ejemplo de ejecución
+![Escaneo Exitoso](scanneo_map.png)
+
 ---
 *Nota: Herramienta creada con fines educativos y de auditoría ética exclusivamente.*
